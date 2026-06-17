@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp" android:height="56dp"
+    android:viewportWidth="56" android:viewportHeight="56">
+
+    <!-- Background circle (cx=28, cy=28, r=28) converted from <circle> to <path> -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M28,0 A28,28 0 1,0 28.001,0 Z"/>
+
+    <!-- Head circle (cx=28, cy=20, r=10) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M28,10 A10,10 0 1,0 28.001,10 Z"/>
+
+    <!-- Body arc -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10,46 C10,38 18,32 28,32 S46,38 46,46"/>
+</vector>

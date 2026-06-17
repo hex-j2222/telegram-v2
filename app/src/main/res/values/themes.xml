@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ─── Splash ───────────────────────────────────────────── -->
+    <style name="Theme.TelegramVault.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/space_void</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_vault_logo</item>
+        <item name="windowSplashScreenAnimationDuration">800</item>
+        <item name="postSplashScreenTheme">@style/Theme.TelegramVault</item>
+    </style>
+
+    <!-- ─── Main Space Theme ──────────────────────────────────── -->
+    <style name="Theme.TelegramVault" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorPrimaryVariant">@color/accent_cyan_dim</item>
+        <item name="colorOnPrimary">@color/space_void</item>
+        <item name="colorSecondary">@color/accent_purple</item>
+        <item name="colorSecondaryVariant">@color/accent_purple_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:statusBarColor">@color/space_void</item>
+        <item name="android:navigationBarColor">@color/space_void</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/inter</item>
+
+        <!-- Component styles -->
+        <item name="materialButtonStyle">@style/Widget.Vault.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.Vault.Card</item>
+        <item name="textInputStyle">@style/Widget.Vault.TextInput</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.Vault.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.Vault.Large</item>
+        <item name="switchStyle">@style/Widget.Vault.Switch</item>
+    </style>
+
+    <!-- ─── Button — Gradient Primary ───────────────────────── -->
+    <style name="Widget.Vault.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="backgroundTint">@color/accent_cyan</item>
+        <item name="android:textColor">@color/space_void</item>
+        <item name="rippleColor">@color/accent_cyan_dim</item>
+        <item name="elevation">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.Vault.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="strokeColor">@color/accent_cyan</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/accent_cyan</item>
+        <item name="backgroundTint">@color/transparent</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="Widget.Vault.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- ─── Card ─────────────────────────────────────────────── -->
+    <style name="Widget.Vault.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface_card</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/stroke_subtle</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Vault.Card.Accent" parent="Widget.Vault.Card">
+        <item name="strokeColor">@color/stroke_accent</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <!-- ─── TextInput ─────────────────────────────────────────── -->
+    <style name="Widget.Vault.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/text_input_stroke</item>
+        <item name="boxBackgroundColor">@color/surface_input</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+    </style>
+
+    <!-- ─── Switch ────────────────────────────────────────────── -->
+    <style name="Widget.Vault.Switch" parent="Widget.MaterialComponents.CompoundButton.Switch">
+        <item name="thumbTint">@color/switch_thumb_color</item>
+        <item name="trackTint">@color/switch_track_color</item>
+    </style>
+
+    <!-- ─── Shapes ────────────────────────────────────────────── -->
+    <style name="Shape.Vault.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="Shape.Vault.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- ─── PIN Dot ───────────────────────────────────────────── -->
+    <style name="PinDot">
+        <item name="android:layout_width">14dp</item>
+        <item name="android:layout_height">14dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:background">@drawable/pin_dot_selector</item>
+    </style>
+
+    <!-- ─── Keypad button ─────────────────────────────────────── -->
+    <style name="KeypadButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="backgroundTint">@color/keypad_bg</item>
+        <item name="cornerRadius">36dp</item>
+        <item name="rippleColor">@color/keypad_ripple</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- ─── Toolbar back button ───────────────────────────────── -->
+    <style name="IconButton">
+        <item name="android:layout_width">42dp</item>
+        <item name="android:layout_height">42dp</item>
+        <item name="android:padding">9dp</item>
+        <item name="android:background">@drawable/bg_icon_btn</item>
+    </style>
+
+    <!-- ─── Section header label ──────────────────────────────── -->
+    <style name="SectionLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textColor">@color/accent_cyan</item>
+        <item name="android:letterSpacing">0.10</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+
+    <!-- ─── Settings row ─────────────────────────────────────── -->
+    <style name="SettingsRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">58dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+</resources>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <View android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_space_gradient"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingBottom="40dp">
+
+            <!-- Header -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+                <ImageView android:id="@+id/btnBack"
+                    android:layout_width="42dp" android:layout_height="42dp"
+                    android:src="@drawable/ic_arrow_back"
+                    android:tint="@color/text_secondary"
+                    android:background="@drawable/bg_icon_btn"
+                    android:padding="9dp"
+                    android:contentDescription="@string/back"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="14dp"
+                    android:text="@string/api_guide_title"
+                    android:textSize="20sp"
+                    android:fontFamily="@font/inter_bold"
+                    android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <!-- Steps card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:cardCornerRadius="18dp"
+                app:cardBackgroundColor="@color/surface_card"
+                app:strokeColor="@color/stroke_accent"
+                app:strokeWidth="1.5dp"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="20dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <!-- Step helper: generate step rows -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="16dp">
+                        <TextView android:layout_width="28dp" android:layout_height="28dp"
+                            android:text="1"
+                            android:gravity="center"
+                            android:textSize="13sp"
+                            android:fontFamily="@font/inter_bold"
+                            android:textColor="@color/space_void"
+                            android:background="@drawable/bg_avatar_gradient"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:text="@string/api_guide_step1"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_primary"
+                            android:textDirection="any"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="16dp">
+                        <TextView android:layout_width="28dp" android:layout_height="28dp"
+                            android:text="2" android:gravity="center"
+                            android:textSize="13sp" android:fontFamily="@font/inter_bold"
+                            android:textColor="@color/space_void"
+                            android:background="@drawable/bg_avatar_gradient"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="14dp"
+                            android:text="@string/api_guide_step2"
+                            android:textSize="14sp" android:textColor="@color/text_primary"
+                            android:textDirection="any"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="16dp">
+                        <TextView android:layout_width="28dp" android:layout_height="28dp"
+                            android:text="3" android:gravity="center"
+                            android:textSize="13sp" android:fontFamily="@font/inter_bold"
+                            android:textColor="@color/space_void"
+                            android:background="@drawable/bg_avatar_gradient"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="14dp"
+                            android:text="@string/api_guide_step3"
+                            android:textSize="14sp" android:textColor="@color/text_primary"
+                            android:textDirection="any"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginBottom="16dp">
+                        <TextView android:layout_width="28dp" android:layout_height="28dp"
+                            android:text="4" android:gravity="center"
+                            android:textSize="13sp" android:fontFamily="@font/inter_bold"
+                            android:textColor="@color/space_void"
+                            android:background="@drawable/bg_avatar_gradient"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="14dp"
+                            android:text="@string/api_guide_step4"
+                            android:textSize="14sp" android:textColor="@color/text_primary"
+                            android:textDirection="any"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+                        <TextView android:layout_width="28dp" android:layout_height="28dp"
+                            android:text="5" android:gravity="center"
+                            android:textSize="13sp" android:fontFamily="@font/inter_bold"
+                            android:textColor="@color/space_void"
+                            android:background="@drawable/bg_avatar_gradient"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:layout_marginStart="14dp"
+                            android:text="@string/api_guide_step5"
+                            android:textSize="14sp" android:textColor="@color/text_primary"
+                            android:textDirection="any"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Open button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenWebsite"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="@string/open_telegram_website"
+                style="@style/Widget.Vault.Button"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

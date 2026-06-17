@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary">
+
+    <!-- Space background -->
+    <View android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_space_gradient"/>
+
+    <!-- Top App Bar -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/transparent"
+        app:elevation="0dp">
+
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="16dp">
+
+            <!-- Logo icon + title -->
+            <ImageView android:layout_width="28dp" android:layout_height="28dp"
+                android:src="@drawable/ic_vault_logo"
+                android:tint="@color/accent_cyan"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/my_accounts"
+                android:textSize="20sp"
+                android:fontFamily="@font/inter_bold"
+                android:textColor="@color/text_primary"/>
+
+            <!-- Settings icon button -->
+            <ImageView android:id="@+id/btnSettings"
+                android:layout_width="42dp" android:layout_height="42dp"
+                android:src="@drawable/ic_settings"
+                android:tint="@color/text_secondary"
+                android:background="@drawable/bg_icon_btn"
+                android:padding="9dp"
+                android:contentDescription="@string/settings"/>
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Accounts RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAccounts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="96dp"
+        android:visibility="gone"/>
+
+    <!-- Empty State -->
+    <LinearLayout android:id="@+id/emptyState"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingHorizontal="40dp"
+        android:paddingTop="64dp"
+        android:visibility="gone">
+
+        <!-- Star / empty icon -->
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_width="180dp" android:layout_height="180dp"
+            app:lottie_rawRes="@raw/anim_empty"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/no_accounts_title"
+            android:textSize="20sp"
+            android:fontFamily="@font/inter_semibold"
+            android:textColor="@color/text_primary"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/no_accounts_desc"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.6"
+            android:layout_marginTop="10dp"/>
+    </LinearLayout>
+
+    <!-- Progress -->
+    <ProgressBar android:id="@+id/progressBar"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminateTint="@color/accent_cyan"
+        android:visibility="gone"/>
+
+    <!-- FAB — Add Account -->
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fabAddAccount"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        android:text="@string/add_account"
+        android:textColor="@color/space_void"
+        android:fontFamily="@font/inter_semibold"
+        android:textSize="14sp"
+        app:icon="@drawable/ic_add"
+        app:iconTint="@color/space_void"
+        app:backgroundTint="@color/accent_cyan"
+        app:elevation="4dp"
+        app:layout_behavior="com.google.android.material.behavior.HideBottomViewOnScrollBehavior"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

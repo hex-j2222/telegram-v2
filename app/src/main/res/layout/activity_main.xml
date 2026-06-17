@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/space_void">
+
+    <!-- Animated starfield — drawn behind all fragments -->
+    <com.telegramvault.ui.custom.StarfieldView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <!-- Nav host — fragments are transparent to show stars through -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/navHostFragment"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="false"/>
+
+</FrameLayout>
